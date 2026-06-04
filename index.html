@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Elegante - Premium Tikuv Sexi & Atelye</title>
+    <meta name="description" content="Toshkentdagi eng premium milliy va zamonaviy ko'ylaklar tikuv sexi. Kechki liboslar, to'y ko'ylaklari va milliy liboslarni professional darajada tikish.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Notification Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Header Navigation -->
+    <header class="app-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="logo-btn">
+                <span class="gold-text">La</span> Elegante
+            </a>
+            <nav class="main-nav" id="main-nav">
+                <a href="#home" class="nav-link active">Bosh sahifa</a>
+                <a href="#services" class="nav-link">Xizmatlar</a>
+                <a href="#portfolio" class="nav-link">Galereya</a>
+                <a href="#order-section" class="nav-link">Buyurtma berish</a>
+                <a href="#contact" class="nav-link">Aloqa</a>
+                <button class="btn btn-outline" id="go-dashboard-btn">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-9 14H5v-2h5v2zm0-4H5v-2h5v2zm0-4H5V7h5v2zm9 8h-7v-2h7v2zm0-4h-7v-2h7v2zm0-4h-7V7h7v2z"/></svg>
+                    Boshqaruv
+                </button>
+            </nav>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- PUBLIC LANDING PAGE VIEW -->
+    <main id="landing-page-view">
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="subtitle">Eksklyuziv Tikuv Atelyesi</span>
+                    <h1>Siz orzu qilgan <br><span class="gold-gradient-text">Mukammal Liboslar</span></h1>
+                    <p>Har bir chokda nafosat va an'ana. Sizning o'lchamlaringiz va xohishingiz asosida yaratilgan betakror kechki, milliy va zamonaviy ko'ylaklar.</p>
+                    <div class="hero-actions">
+                        <a href="#order-section" class="btn btn-primary">Onlayn Buyurtma Berish</a>
+                        <a href="#services" class="btn btn-secondary">Xizmatlarimiz</a>
+                    </div>
+                    <div class="hero-features">
+                        <div class="feature-badge">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                            <span>100% Sifat Kafolati</span>
+                        </div>
+                        <div class="feature-badge">
+                            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm3.3 14.79L11 12.9V7h1.5v5.2l3.7 2.2-.7 1.35z"/></svg>
+                            <span>Tezkor yetkazish</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="dress-showcase-card">
+                        <div class="dress-image-container">
+                            <img src="evening_dress_gold.png" alt="Hashamatli Kechki Libos" id="hero-dress-img">
+                            <div class="dress-tag">Premium Ko'ylak</div>
+                        </div>
+                        <div class="dress-card-info">
+                            <h3>L'Or Doré</h3>
+                            <p>Oltin rangli, ipak astarli va qo'lda ishlangan naqshli kechki ko'ylak.</p>
+                            <span class="price">1 200 000 UZS dan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="gold-text">Biz Nimalar Tikamiz?</span>
+                    <h2>Premium Yo'nalishlarimiz</h2>
+                    <p>Har bir ko'ylak toifasi uchun eng sara matolar va professional dizaynerlar yondashuvi taklif etiladi.</p>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                        </div>
+                        <h3>Kechki Ko'ylaklar</h3>
+                        <p>Tantanalar va kechki tadbirlar uchun atlas, shifon va baxmaldan tikilgan nafis liboslar.</p>
+                        <ul class="service-features">
+                            <li>Individual dizayn loyihasi</li>
+                            <li>Qo'lda munchoq va kashta tikish</li>
+                            <li>Mukammal o'tirishi</li>
+                        </ul>
+                        <div class="service-price">
+                            <span>Boshlang'ich narx:</span>
+                            <strong>600 000 UZS</strong>
+                        </div>
+                        <a href="#order-section" class="btn btn-text order-trigger" data-type="Kechki Ko'ylak">Buyurtma berish &rarr;</a>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card featured">
+                        <div class="popular-badge">Eng ommabop</div>
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+                        </div>
+                        <h3>Milliy Liboslar</h3>
+                        <p>Marg'ilon adrasi va shoyisidan tikilgan, milliy qadriyatlar va zamonaviy uslub uyg'unligi.</p>
+                        <ul class="service-features">
+                            <li>Haqiqiy Marg'ilon shoyisi va adras</li>
+                            <li>Milliy va zamonaviy uslubdagi bichimlar</li>
+                            <li>Choponlar va yaktaklar bilan komplekt</li>
+                        </ul>
+                        <div class="service-price">
+                            <span>Boshlang'ich narx:</span>
+                            <strong>400 000 UZS</strong>
+                        </div>
+                        <a href="#order-section" class="btn btn-primary order-trigger" data-type="Milliy Libos">Buyurtma berish &rarr;</a>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                        </div>
+                        <h3>Kelin Ko'ylaklar</h3>
+                        <p>Hayotingizdagi eng muhim kun uchun orzuingizdagi oq kelin ko'ylagini yaratamiz.</p>
+                        <ul class="service-features">
+                            <li>Premium fransuz to'rlari</li>
+                            <li>Korsetlarni maxsus mustahkamlash</li>
+                            <li>3 martagacha kiyib ko'rib sozlash</li>
+                        </ul>
+                        <div class="service-price">
+                            <span>Boshlang'ich narx:</span>
+                            <strong>2 000 000 UZS</strong>
+                        </div>
+                        <a href="#order-section" class="btn btn-text order-trigger" data-type="Kelin Ko'ylagi">Buyurtma berish &rarr;</a>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                        </div>
+                        <h3>Kundalik & Ofis Ko'ylaklari</h3>
+                        <p>Ish va kundalik hayotda qulay, nafis va sifatli matolardan tikilgan zamonaviy ko'ylaklar.</p>
+                        <ul class="service-features">
+                            <li>Tabiiy paxta va zig'ir matolari</li>
+                            <li>Minimalistik va klassik modellar</li>
+                            <li>Tez kir bo'lmaydigan va dazmollanadigan bichimlar</li>
+                        </ul>
+                        <div class="service-price">
+                            <span>Boshlang'ich narx:</span>
+                            <strong>200 000 UZS</strong>
+                        </div>
+                        <a href="#order-section" class="btn btn-text order-trigger" data-type="Kundalik Ko'ylak">Buyurtma berish &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Gallery -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="gold-text">Bizning Ishlarimiz</span>
+                    <h2>Galereya & Portfolio</h2>
+                    <p>Seximizdan chiqqan, mijozlarimizga quvonch ulashgan sara ko'ylaklar to'plami.</p>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Barchasi</button>
+                    <button class="filter-btn" data-filter="kechki">Kechki</button>
+                    <button class="filter-btn" data-filter="milliy">Milliy</button>
+                    <button class="filter-btn" data-filter="kelin">Kelinlar uchun</button>
+                    <button class="filter-btn" data-filter="kundalik">Kundalik</button>
+                </div>
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <!-- Dynamic Portfolio Items (JS or generated images) -->
+                    <div class="portfolio-item" data-category="kechki">
+                        <img src="evening_dress_gold.png" alt="Oltin Kechki Ko'ylak">
+                        <div class="portfolio-overlay">
+                            <h4>"Zarrin Afsona" Kechki Ko'ylak</h4>
+                            <p>Oltin rang iplar va toshlar bilan bezatilgan premium ko'ylak.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="milliy">
+                        <img src="national_dress_uzbek.png" alt="Milliy adras ko'ylak">
+                        <div class="portfolio-overlay">
+                            <h4>"Bahor Nafasi" Adras Libos</h4>
+                            <p>Zamonaviy shaklda kesilgan Marg'ilon adrasidan ajoyib ko'ylak.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="kelin">
+                        <img src="wedding_dress_bridal.png" alt="Oq kelin ko'ylagi">
+                        <div class="portfolio-overlay">
+                            <h4>"Nafis Kelinchak" Kelin Ko'ylagi</h4>
+                            <p>Klassik oq kelin ko'ylagi, fransuz to'rlari va uzun poyandozli.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="kundalik">
+                        <img src="casual_dress_modern.png" alt="Ofis uchun ko'ylak">
+                        <div class="portfolio-overlay">
+                            <h4>"Royal Blue" Kundalik Ko'ylak</h4>
+                            <p>Kundalik va ofis uchun mo'ljallangan quyuq ko'k rangli paxtali mato.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Order Section -->
+        <section id="order-section" class="order-section">
+            <div class="order-bg-pattern"></div>
+            <div class="container">
+                <div class="order-wrapper">
+                    <div class="order-info-side">
+                        <h2>Eksklyuziv Buyurtma Berish</h2>
+                        <p>O'z o'lchamlaringizni kiriting va o'zingiz xohlagan matoni tanlang. Bizning ustalarimiz sizga mos narx va muddatni aniqlab berishadi.</p>
+                        <div class="steps-progress">
+                            <div class="step-indicator active" data-step="1">1<span>Bichim</span></div>
+                            <div class="step-line"></div>
+                            <div class="step-indicator" data-step="2">2<span>O'lchamlar</span></div>
+                            <div class="step-line"></div>
+                            <div class="step-indicator" data-step="3">3<span>Ma'lumotlar</span></div>
+                        </div>
+                        <div class="interactive-garment-preview" id="interactive-preview">
+                            <div class="garment-dummy">
+                                <div class="dummy-neck"></div>
+                                <div class="dummy-body" id="preview-body"></div>
+                                <div class="dummy-skirt" id="preview-skirt"></div>
+                            </div>
+                            <div class="preview-labels">
+                                <span class="label-badge" id="preview-type-badge">Kechki ko'ylak</span>
+                                <span class="label-badge" id="preview-fabric-badge">Shifon mato</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-form-side">
+                        <form id="custom-order-form" class="custom-order-form">
+                            <!-- Step 1: Dress Specs -->
+                            <div class="form-step active" id="form-step-1">
+                                <h3>Libos Toifasi va Material</h3>
+                                <div class="form-group">
+                                    <label for="dress-type">Ko'ylak turi</label>
+                                    <select id="dress-type" required>
+                                        <option value="Kechki Ko'ylak">Kechki Ko'ylak (Tantanalar uchun)</option>
+                                        <option value="Milliy Libos">Milliy Ko'ylak (Adras / Atlas)</option>
+                                        <option value="Kelin Ko'ylagi">Kelin Ko'ylagi (To'y uchun)</option>
+                                        <option value="Kundalik Ko'ylak">Kundalik / Ofis Ko'ylagi</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="fabric-type">Mato turi</label>
+                                    <select id="fabric-type" required>
+                                        <option value="Shifon">Shifon (Nafis va yengil)</option>
+                                        <option value="Adras">Marg'ilon Adrasi (Milliy va hashamatli)</option>
+                                        <option value="Baxmal">Baxmal (Qalin va olijanob)</option>
+                                        <option value="Atlas">Ipak Atlas (Yaltiroq va mayin)</option>
+                                        <option value="Linen / Zig'ir">Linen / Paxta (Kundalik qulay)</option>
+                                        <option value="Mijoz matosi">O'z matom bilan boraman</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="dress-color">Rang palitrasi</label>
+                                    <div class="color-picker-grid">
+                                        <label class="color-option" style="background-color: #D4AF37;"><input type="radio" name="dress-color" value="Tilla / Sariq" checked></label>
+                                        <label class="color-option" style="background-color: #722F37;"><input type="radio" name="dress-color" value="Bordo / Qizil"></label>
+                                        <label class="color-option" style="background-color: #0F52BA;"><input type="radio" name="dress-color" value="Sapfir Ko'k"></label>
+                                        <label class="color-option" style="background-color: #177245;"><input type="radio" name="dress-color" value="Zumrad Yashil"></label>
+                                        <label class="color-option" style="background-color: #FFFFFF;"><input type="radio" name="dress-color" value="Oq / Kelinlik"></label>
+                                        <label class="color-option" style="background-color: #1A1A1A;"><input type="radio" name="dress-color" value="Klassik Qora"></label>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-primary next-step-btn">Keyingisi &rarr;</button>
+                            </div>
+
+                            <!-- Step 2: Measurements -->
+                            <div class="form-step" id="form-step-2">
+                                <h3>O'lchamlar (sm hisobida)</h3>
+                                <p class="step-desc">Agar aniq o'lchamlaringizni bilmasangiz, taxminiy qiymat kiriting. Atelyemizda qaytadan o'lchaymiz.</p>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="measure-bust">Ko'krak aylanasi (Bust)</label>
+                                        <input type="number" id="measure-bust" placeholder="88" min="60" max="150" value="88">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="measure-waist">Bel aylanasi (Waist)</label>
+                                        <input type="number" id="measure-waist" placeholder="70" min="50" max="130" value="70">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="measure-hips">Dumba aylanasi (Hips)</label>
+                                        <input type="number" id="measure-hips" placeholder="96" min="70" max="160" value="96">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="measure-height">Bo'yingiz (Balandlik)</label>
+                                        <input type="number" id="measure-height" placeholder="165" min="120" max="210" value="165">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="measure-sleeve">Yeng uzunligi</label>
+                                        <input type="number" id="measure-sleeve" placeholder="58" min="10" max="80" value="58">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="measure-length">Libos umumiy uzunligi</label>
+                                        <input type="number" id="measure-length" placeholder="140" min="50" max="200" value="140">
+                                    </div>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-secondary prev-step-btn">&larr; Orqaga</button>
+                                    <button type="button" class="btn btn-primary next-step-btn">Keyingisi &rarr;</button>
+                                </div>
+                            </div>
+
+                            <!-- Step 3: Contact & Submit -->
+                            <div class="form-step" id="form-step-3">
+                                <h3>Mijoz Ma'lumotlari</h3>
+                                <div class="form-group">
+                                    <label for="client-name">F.I.Sh. (Ismingiz)</label>
+                                    <input type="text" id="client-name" placeholder="Masalan: Rayhona Aliyeva" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="client-phone">Telefon raqamingiz</label>
+                                    <input type="tel" id="client-phone" placeholder="+998 (90) 123-45-67" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="order-deadline">Kutilayotgan topshirish muddati</label>
+                                    <input type="date" id="order-deadline" required>
+                                </div>
+                                <div class="form-group check-group">
+                                    <input type="checkbox" id="order-urgent">
+                                    <label for="order-urgent" class="check-label">Tezlashtirilgan buyurtma (+20% qo'shimcha narx, 3 kunda tayyor bo'ladi)</label>
+                                </div>
+                                <div class="price-estimate-box">
+                                    <span>Taxminiy narx:</span>
+                                    <span class="estimated-price" id="estimated-price-val">1 800 000 UZS</span>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-secondary prev-step-btn">&larr; Orqaga</button>
+                                    <button type="submit" class="btn btn-gold" id="submit-order-btn">Buyurtmani Tasdiqlash</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Biz Bilan Bog'laning</h2>
+                        <p>Savollaringiz bormi yoki kiyib ko'rishga yozilmoqchimisiz? Telefon qiling yoki xabar qoldiring.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                                <div>
+                                    <h4>Manzilimiz:</h4>
+                                    <p>Toshkent shahri, Chilonzor tumani, Lutfiy ko'chasi, 45-uy</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.57a1 1 0 0 0-1.01.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.2a1 1 0 0 0 .24-1.01 11.285 11.285 0 0 1-.57-3.53c0-.56-.45-1-1-1H3c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.58c0-.56-.45-1-1-1z"/></svg>
+                                <div>
+                                    <h4>Telefon:</h4>
+                                    <p>+998 (95) 777-12-34<br>+998 (90) 999-88-77</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                                <div>
+                                    <h4>Elektron Pochta:</h4>
+                                    <p>info@laelegante.uz</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-card">
+                        <h3>Murojaat Qoldirish</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">Ismingiz</label>
+                                <input type="text" id="contact-name" placeholder="Ismingizni yozing" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-phone">Telefoningiz</label>
+                                <input type="tel" id="contact-phone" placeholder="+998 (90) 123-45-67" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-msg">Xabaringiz</label>
+                                <textarea id="contact-msg" rows="4" placeholder="Qanday ko'ylak buyurtma qilmoqchisiz yoki qachon kelmoqchisiz?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Xabarni Yuborish</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MANAGER DASHBOARD VIEW (HIDDEN BY DEFAULT) -->
+    <div id="dashboard-view" class="dashboard-view" style="display: none;">
+        
+        <!-- Auth Screen Overlay -->
+        <div id="dashboard-auth-screen" class="dashboard-auth-screen">
+            <div class="auth-card">
+                <div class="auth-icon">
+                    <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                </div>
+                <h2>Boshqaruv Tizimi</h2>
+                <p>Ushbu bo'limga faqat sex ma'muri va ustaboshi kira oladi. Parolni kiriting.</p>
+                <form id="auth-form">
+                    <div class="form-group">
+                        <label for="admin-password">Parol</label>
+                        <input type="password" id="admin-password" placeholder="Parolni kiriting..." required>
+                        <span class="auth-hint">Parol: admin</span>
+                    </div>
+                    <div class="auth-actions">
+                        <button type="button" class="btn btn-secondary" id="exit-auth-btn">Orqaga (Saytga qaytish)</button>
+                        <button type="submit" class="btn btn-gold">Tizimga Kirish</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Dashboard Internal Area -->
+        <div class="dashboard-layout" id="dashboard-layout" style="display: none;">
+            <!-- Sidebar -->
+            <aside class="db-sidebar">
+                <div class="sidebar-brand">
+                    <span class="gold-text">La</span> Elegante Admin
+                </div>
+                <nav class="sidebar-nav">
+                    <button class="sb-link active" data-tab="db-overview">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+                        Umumiy holat
+                    </button>
+                    <button class="sb-link" data-tab="db-orders">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+                        Buyurtmalar
+                    </button>
+                    <button class="sb-link" data-tab="db-workers">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                        Chevarlar (Ishchilar)
+                    </button>
+                    <button class="sb-link" data-tab="db-inventory">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H9v-2h6v2zm3-4H6v-2h12v2zm0-4H6V8h12v2z"/></svg>
+                        Omborxona (Matolar)
+                    </button>
+                </nav>
+                <div class="sidebar-footer">
+                    <button class="btn btn-outline btn-block" id="logout-admin-btn">Chiqish (Tizimdan)</button>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="db-main-content">
+                <!-- Top Header -->
+                <header class="db-top-header">
+                    <div class="db-title-area">
+                        <h1 id="db-section-title">Umumiy Holat</h1>
+                    </div>
+                    <div class="db-user-area">
+                        <span class="user-role">Bosh Usta</span>
+                        <div class="user-avatar">BU</div>
+                    </div>
+                </header>
+
+                <!-- TAB: Overview -->
+                <section class="db-section active" id="db-overview">
+                    <!-- Stat Cards -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon income">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                            </div>
+                            <div class="stat-details">
+                                <span class="stat-label">Jami Tushum (Oy)</span>
+                                <h3 id="stat-total-revenue">0 UZS</h3>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon orders">
+                                <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H7v-2h5v2zm3-4H7v-2h8v2zm0-4H7V7h8v2z"/></svg>
+                            </div>
+                            <div class="stat-details">
+                                <span class="stat-label">Faol Buyurtmalar</span>
+                                <h3 id="stat-active-orders">0 ta</h3>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon workers">
+                                <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            </div>
+                            <div class="stat-details">
+                                <span class="stat-label">Jami Chevarlar</span>
+                                <h3 id="stat-total-workers">0 nafar</h3>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon alerts">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                            </div>
+                            <div class="stat-details">
+                                <span class="stat-label">Kam Qolgan Matolar</span>
+                                <h3 id="stat-low-materials">0 tur</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Charts and Recent Activity -->
+                    <div class="dashboard-analytics-grid">
+                        <div class="analytics-card">
+                            <h3>Tikuv Ishlari Dinamikasi (Haftalik)</h3>
+                            <div class="chart-container" id="revenue-chart-wrapper">
+                                <!-- Dynamic SVG Line Chart -->
+                                <svg id="production-chart" class="svg-chart" viewBox="0 0 500 200">
+                                    <!-- Dynamic Grid and Paths generated in app.js -->
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="analytics-card">
+                            <h3>Yaqindagi Buyurtmalar</h3>
+                            <div class="recent-list" id="recent-orders-list">
+                                <!-- Rendered dynamically by JS -->
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB: Orders Manager -->
+                <section class="db-section" id="db-orders">
+                    <div class="table-actions">
+                        <div class="search-filter-bar">
+                            <input type="text" id="order-search" placeholder="Mijoz ismi yoki raqami orqali qidirish...">
+                            <select id="order-status-filter">
+                                <option value="all">Barcha holatlar</option>
+                                <option value="Kutilmoqda">Kutilmoqda (Yangi)</option>
+                                <option value="Tikilmoqda">Tikilmoqda</option>
+                                <option value="Tayyor">Tayyor</option>
+                                <option value="Topshirildi">Topshirildi</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-gold" id="add-order-btn-modal">Yangi Buyurtma Qo'shish</button>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="db-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Mijoz F.I.Sh</th>
+                                    <th>Ko'ylak turi</th>
+                                    <th>Belgilangan muddat</th>
+                                    <th>Narx</th>
+                                    <th>Mas'ul chevar</th>
+                                    <th>Holat</th>
+                                    <th>Amallar</th>
+                                </tr>
+                            </thead>
+                            <tbody id="orders-table-body">
+                                <!-- Dynamic rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- TAB: Workers (Chevarlar) Manager -->
+                <section class="db-section" id="db-workers">
+                    <div class="table-actions">
+                        <h3>Sex Chevarlari va Ustalar</h3>
+                        <button class="btn btn-gold" id="add-worker-btn-modal">Yangi Ishchi Qo'shish</button>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="db-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Ismi</th>
+                                    <th>Lavozimi</th>
+                                    <th>Faol buyurtmalari</th>
+                                    <th>Bajarilgan ko'ylaklar</th>
+                                    <th>Oylik stavka</th>
+                                    <th>Holati</th>
+                                    <th>Amallar</th>
+                                </tr>
+                            </thead>
+                            <tbody id="workers-table-body">
+                                <!-- Dynamic rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- TAB: Inventory (Omborxona) Manager -->
+                <section class="db-section" id="db-inventory">
+                    <div class="table-actions">
+                        <h3>Matolar va Furnituralar</h3>
+                        <button class="btn btn-gold" id="add-material-btn-modal">Yangi Material Qo'shish</button>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="db-table">
+                            <thead>
+                                <tr>
+                                    <th>Kodi</th>
+                                    <th>Nomi</th>
+                                    <th>Turi</th>
+                                    <th>Miqdori (Metr / Dona)</th>
+                                    <th>Holat</th>
+                                    <th>So'nggi yangilanish</th>
+                                    <th>Amallar</th>
+                                </tr>
+                            </thead>
+                            <tbody id="inventory-table-body">
+                                <!-- Dynamic rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+
+    </div>
+
+    <!-- MODAL: Order Form (Add / Edit) -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="order-modal-title">Yangi Buyurtma Qo'shish</h2>
+            <form id="db-order-form">
+                <input type="hidden" id="edit-order-id">
+                <div class="form-group">
+                    <label for="db-client-name">Mijoz Ismi</label>
+                    <input type="text" id="db-client-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="db-client-phone">Telefon raqami</label>
+                    <input type="tel" id="db-client-phone" required>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="db-dress-type">Ko'ylak turi</label>
+                        <select id="db-dress-type" required>
+                            <option value="Kechki Ko'ylak">Kechki Ko'ylak</option>
+                            <option value="Milliy Libos">Milliy Libos (Adras/Atlas)</option>
+                            <option value="Kelin Ko'ylagi">Kelin Ko'ylagi</option>
+                            <option value="Kundalik Ko'ylak">Kundalik Ko'ylak</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="db-fabric-type">Mato turi</label>
+                        <input type="text" id="db-fabric-type" required>
+                    </div>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="db-order-price">Narxi (UZS)</label>
+                        <input type="number" id="db-order-price" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="db-order-deadline">Muddat</label>
+                        <input type="date" id="db-order-deadline" required>
+                    </div>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="db-assigned-worker">Mas'ul Chevar</label>
+                        <select id="db-assigned-worker">
+                            <!-- Populated via JS -->
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="db-order-status">Buyurtma holati</label>
+                        <select id="db-order-status">
+                            <option value="Kutilmoqda">Kutilmoqda</option>
+                            <option value="Tikilmoqda">Tikilmoqda</option>
+                            <option value="Tayyor">Tayyor</option>
+                            <option value="Topshirildi">Topshirildi</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary close-modal-btn">Bekor qilish</button>
+                    <button type="submit" class="btn btn-gold">Saqlash</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: Worker Form (Add) -->
+    <div id="worker-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Yangi Ishchi Qo'shish</h2>
+            <form id="db-worker-form">
+                <div class="form-group">
+                    <label for="db-worker-name">F.I.Sh</label>
+                    <input type="text" id="db-worker-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="db-worker-role">Lavozimi</label>
+                    <select id="db-worker-role" required>
+                        <option value="Bosh chevar">Bosh chevar</option>
+                        <option value="Usta chevar">Usta chevar</option>
+                        <option value="Tikuvchi yordamchisi">Tikuvchi yordamchisi</option>
+                        <option value="Dizayner-bichuvchi">Dizayner-bichuvchi</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="db-worker-salary">Oylik stavka (UZS)</label>
+                    <input type="number" id="db-worker-salary" required>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary close-modal-btn">Bekor qilish</button>
+                    <button type="submit" class="btn btn-gold">Qo'shish</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: Material Form (Add) -->
+    <div id="material-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Yangi Material Qo'shish</h2>
+            <form id="db-material-form">
+                <div class="form-group">
+                    <label for="db-material-name">Material nomi</label>
+                    <input type="text" id="db-material-name" placeholder="Masalan: Qizil Baxmal mato" required>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="db-material-type">Turi</label>
+                        <select id="db-material-type" required>
+                            <option value="Mato">Mato (Metr)</option>
+                            <option value="Furnitura">Furnitura (Dona)</option>
+                            <option value="Ip">Ip (G'altak)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="db-material-qty">Boshlang'ich miqdor</label>
+                        <input type="number" id="db-material-qty" min="0" value="50" required>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary close-modal-btn">Bekor qilish</button>
+                    <button type="submit" class="btn btn-gold">Qo'shish</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="app-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 La Elegante Tikuv Sexi. Barcha huquqlar himoyalangan.</p>
+            <div class="footer-links">
+                <a href="#home">Bosh sahifa</a>
+                <a href="#services">Xizmatlar</a>
+                <a href="#portfolio">Galereya</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
